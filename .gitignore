@@ -1,0 +1,12 @@
+# Android Studio / JDK / Build directories
+.jdks/
+/.gradle/
+/app/build/
+/build/
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.iml
+.DS_Store

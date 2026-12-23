@@ -1,0 +1,6 @@
+{
+  "name": "Meu Fiat 500",
+  "description": "Aplicativo exclusivo para proprietários do Fiat 500 com plano de manutenção oficial, manual do proprietário, gestão de peças e controle financeiro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
